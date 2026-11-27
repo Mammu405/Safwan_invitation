@@ -1,6 +1,6 @@
 # Safwan P & Shada Yaseen — Wedding Invitation
 
-Static site (no server needed).
+Static site (no server needed) .
 
 ```
 index.html
