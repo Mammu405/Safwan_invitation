@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Safwan P &amp; Shada Yaseen - Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to the Nikah of Safwan P &amp; Shada Yaseen - 19 &amp; 20 December 2026. Open to view the details, directions and send your blessings.">
+  <meta name="theme-color" content="#f3e4ea">
+
+  <!-- Wedding mark for the browser tab and home-screen icon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- WhatsApp / Facebook / Telegram link preview.
+       IMPORTANT: replace YOUR-DOMAIN.vercel.app with your real Vercel domain (3 places below) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Safwan P &amp; Shada Yaseen">
+  <meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/">
+  <meta property="og:title" content="Safwan P &amp; Shada Yaseen - Wedding Invitation">
+  <meta property="og:description" content="You are cordially invited to the Nikah of Safwan P &amp; Shada Yaseen - 19 &amp; 20 December 2026.">
+  <meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://YOUR-DOMAIN.vercel.app/assets/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wedding invitation of Safwan P and Shada Yaseen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Safwan P &amp; Shada Yaseen - Wedding Invitation">
+  <meta name="twitter:description" content="You are cordially invited - 19 &amp; 20 December 2026.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-locked">
+
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  <a href="#rsvp" id="rsvpPill" class="pill" aria-label="Go to RSVP">Confirm presence</a>
+
+  <!-- ============ INTRO: ENVELOPE ============ -->
+  <div id="intro" class="intro" role="button" tabindex="0" aria-label="Tap to open the invitation">
+    <!-- still = first frame of the opening video (assets/images/envelope-poster.jpg). If missing, the CSS envelope below is shown -->
+    <img class="intro__img" src="assets/images/envelope-poster.jpg" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">
+    <!-- optional opening animation (assets/video/envelope-open.mp4). If missing, the simple fade-open is used -->
+    <video id="introVideo" class="intro__video" muted playsinline preload="auto" poster="assets/images/envelope-poster.jpg" src="assets/video/envelope-open.mp4"></video>
+    <div class="env" aria-hidden="true">
+      <div class="env__back"></div>
+      <div class="env__flap"></div>
+      <div class="env__seal"><span>S&nbsp;&amp;&nbsp;S</span></div>
+    </div>
+    <p class="intro__label">Tap to open</p>
+  </div>
+
+  <!-- music starts with the envelope animation; the speaker button can mute it -->
+  <audio id="music" loop preload="none">
+    <source src="assets/audio/music.mp4" type="audio/mp4">
+    <source src="assets/audio/music.mp3" type="audio/mpeg">
+    <source src="assets/audio/music.m4a" type="audio/mp4">
+    <source src="assets/audio/music.ogg" type="audio/ogg">
+  </audio>
+  <button id="musicBtn" class="music" type="button" aria-label="Mute music" aria-pressed="false" title="Music on/off" hidden>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <path fill="currentColor" d="M3 9.5v5h3.6l4.9 4V5.5l-4.9 4H3z"/>
+      <g class="music__waves" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M14.6 9.2a4 4 0 0 1 0 5.6"/><path d="M17 6.8a7.4 7.4 0 0 1 0 10.4"/>
+      </g>
+      <path class="music__slash" d="M15 9.5l6 5m0-5l-6 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <main class="page">
+
+    <!-- ============ OPENING: BISMILLAH ============ -->
+    <section class="section bism" id="bismillah">
+      <p class="guest" id="guestLine" hidden>Dear <span id="guestName"></span>,</p>
+      <p class="ar-lg reveal" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="caps-sm reveal">In the name of Allah, the Most Gracious, the Most Merciful</p>
+      <img class="divider-img reveal" src="assets/images/divider.png" alt="" aria-hidden="true">
+      <p class="caps-md reveal">Together with our families</p>
+      <p class="lead reveal">With the blessings of Almighty Allah, we cordially invite you to honor us with your gracious presence and prayers at the Nikah of</p>
+    </section>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="sparkles" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <h1 class="names">
+          <span class="script reveal reveal--blur" style="--d:.1s">Safwan P</span>
+          <span class="amp reveal reveal--blur" style="--d:.5s">&amp;</span>
+          <span class="script reveal reveal--blur" style="--d:.8s">Shada Yaseen</span>
+        </h1>
+        <p class="hero__date reveal" style="--d:1.3s">Saturday &nbsp;·&nbsp; 19 December 2026</p>
+        <a href="#us" class="scroll reveal" style="--d:1.7s" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+      </div>
+      <!-- optional transparent PNG that overlaps the seam (see IMAGE_PROMPTS.md). Removed automatically if missing -->
+      <img class="deco deco--garland" src="assets/images/leaf-garland.png" alt="" aria-hidden="true" onerror="this.remove()">
+    </section>
+
+    <!-- ============ THE COUPLE ============ -->
+    <section class="section us" id="us">
+      <figure class="polaroid reveal">
+        <img src="assets/images/couple-polaroid.jpg" alt="Safwan and Shada as children, standing together" loading="lazy">
+      </figure>
+      <p class="us__cap script reveal">Safwan &amp; Shada</p>
+      <p class="caps-sm reveal">Little hearts, one beautiful destiny</p>
+    </section>
+
+    <!-- ============ COUNTDOWN ============ -->
+    <section class="section countdown" id="countdown">
+      <h2 class="title reveal">The Celebration Begins</h2>
+      <div class="count reveal" id="count" aria-live="off">
+        <div><b id="cd-d">00</b><small>Days</small></div>
+        <div><b id="cd-h">00</b><small>Hours</small></div>
+        <div><b id="cd-m">00</b><small>Minutes</small></div>
+        <div><b id="cd-s">00</b><small>Seconds</small></div>
+      </div>
+      <p class="note reveal">“And among His signs is that He created for you spouses from among yourselves, that you may find tranquillity in them.”<br><em>— Qur’an 30:21</em></p>
+    </section>
+
+    <!-- ============ PROGRAMME ============ -->
+    <section class="section program" id="program">
+      <div class="program__drapes"></div>
+      <h2 class="title reveal">Wedding Programme</h2>
+      <p class="sub reveal">19 &amp; 20 December 2026</p>
+
+      <ol class="timeline draw">
+        <li class="reveal">
+          <span class="dot"></span>
+          <p class="tl__when">Sat, 19 Dec 2026 &nbsp;·&nbsp; After Asr</p>
+          <h3>Nikah Ceremony</h3>
+          <p>Madakkara Juma Masjid</p>
+        </li>
+        <li class="reveal">
+          <span class="dot"></span>
+          <p class="tl__when">Sat, 19 Dec 2026 &nbsp;·&nbsp; After Nikah</p>
+          <h3>Procession to the Bride’s House</h3>
+          <p>Departing from the masjid to the bride’s residence</p>
+        </li>
+        <li class="reveal">
+          <span class="dot"></span>
+          <p class="tl__when">Sun, 20 Dec 2026</p>
+          <h3>Wedding Reception</h3>
+          <p>At the Groom’s House</p>
+        </li>
+      </ol>
+      <a id="addCal" class="btn btn--outline reveal" href="#" download="safwan-shada-wedding.ics">Add to calendar</a>
+    </section>
+
+    <!-- ============ VENUES (green) ============ -->
+    <section class="section green venues" id="venue">
+      <div class="swag" aria-hidden="true"><img src="assets/images/floral-swag.png" alt="" decoding="async"></div>
+      <h2 class="title title--light reveal">The Venues</h2>
+
+      <article class="arch reveal">
+        <p class="arch__kicker">Nikah &nbsp;·&nbsp; 19 Dec, after Asr</p>
+        <h3 class="script">Madakkara Juma Masjid</h3>
+        <p class="arch__text">Venue of the Nikah</p>
+        <a class="btn btn--light" data-map="nikah" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+      </article>
+
+      <article class="arch reveal">
+        <p class="arch__kicker">Reception &nbsp;·&nbsp; 20 Dec 2026</p>
+        <h3 class="script">The Groom’s House</h3>
+        <p class="arch__text">Home of Safwan P</p>
+        <a class="btn btn--light" data-map="groom" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+      </article>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section class="section rsvp" id="rsvp">
+      <img class="seam-divider" src="assets/images/divider.png" alt="" aria-hidden="true">
+      <img class="deco deco--corner deco--tl" src="assets/images/corner-spray.png" alt="" aria-hidden="true" onerror="this.remove()">
+      <img class="deco deco--corner deco--tr" src="assets/images/corner-spray.png" alt="" aria-hidden="true" onerror="this.remove()">
+      <h2 class="title reveal">Confirm Your Presence</h2>
+      <p class="sub reveal">Kindly let us know if you will be joining us.</p>
+
+      <div class="form reveal">
+        <label>Your name
+          <input id="rsvpName" type="text" placeholder="Full name" autocomplete="name">
+        </label>
+        <label>Will you attend?
+          <select id="rsvpAttend">
+            <option value="Yes, I will attend">Yes, I will attend</option>
+            <option value="Sorry, I cannot attend">Sorry, I cannot attend</option>
+          </select>
+        </label>
+        <label>Number of guests
+          <input id="rsvpGuests" type="number" min="1" max="20" value="1" inputmode="numeric">
+        </label>
+        <label>Message (optional)
+          <textarea id="rsvpMsg" rows="3" placeholder="Write a message or dua for the couple"></textarea>
+        </label>
+        <button id="rsvpSend" class="btn btn--green btn--shine" type="button">Submit</button>
+        <p id="rsvpStatus" class="form__status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING: DUA (green) ============ -->
+    <section class="section green closing" id="dua">
+      <div class="petals" aria-hidden="true"></div>
+      <div class="swag swag--flip" aria-hidden="true"><img src="assets/images/floral-swag.png" alt="" decoding="async"></div>
+      <p class="ar-lg ar-light reveal" lang="ar" dir="rtl">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا</p>
+      <p class="dua-en reveal">“Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.”<br><em>— Qur’an 25:74</em></p>
+      <div class="divider divider--light reveal"><i></i></div>
+      <p class="lead lead--light reveal">Your heartfelt prayers and warm wishes are the greatest gift you can bestow upon us. We humbly request your Duas for a blessed union filled with love, tranquility, and endless Barakah.</p>
+      <div class="wreath reveal">
+        <img src="assets/images/wreath.png" alt="" aria-hidden="true" decoding="async">
+        <h2 class="wreath__text"><span class="script">Safwan</span><em>&amp;</em><span class="script">Shada</span></h2>
+      </div>
+      <p class="closing__from reveal">With love, the family of Safwan P</p>
+    </section>
+
+  </main>
+
+  <!-- RSVP result popup -->
+  <div id="rsvpModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__card">
+      <div class="modal__icon" id="mIcon" aria-hidden="true"></div>
+      <h3 id="mTitle"></h3>
+      <p id="mText"></p>
+      <div class="modal__actions">
+        <button id="mOk" class="btn btn--green" type="button">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
