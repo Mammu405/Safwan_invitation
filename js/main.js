@@ -115,7 +115,7 @@ const Music = (function () {
     intro.classList.add('has-video', 'is-loading');
     label.textContent = 'Opening invitation...';
     video.addEventListener('timeupdate', () => {
-      if (video.duration && video.currentTime >= video.duration - 0.9) finishVideo();
+      if (video.duration && video.currentTime >= video.duration - 0.2) finishVideo();
     });
     video.addEventListener('ended', finishVideo, { once: true });
 
